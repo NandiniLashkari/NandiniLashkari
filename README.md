@@ -7,7 +7,7 @@
   <a href="https://nandinilashkari.github.io/Nandini_Lashkari_Portfolio/assets/Nandini%20Lashkari%20Resume.pdf"><img src="https://img.shields.io/badge/résumé-0e0d16?style=for-the-badge&logo=readdotcv&logoColor=7fe3d4" alt="Résumé"></a>
 </p>
 
-<img src="assets/hud-projects.svg" width="100%" alt="Projects in view: Shooting Gallery, Library of Floating Books, VR Frenkel Gait Training, AR Public Speaking Coach, AI InterviewBot, Comprehensive AR Platform.">
+<img src="assets/hud-projects.svg" width="100%" alt="Projects in view: Shooting Gallery, Library of Floating Books, VR Frenkel Gait Training, VR Interior Design, AI InterviewBot, Comprehensive AR Platform.">
 
 <p align="center"><sub>source code for each project → pinned repos below</sub></p>
 
